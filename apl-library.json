@@ -1,0 +1,20 @@
+{
+  "name": "django_rest_multiple_models",
+  "package": "django-rest-multiple-models",
+  "version": "1.0.0",
+  "title": "مكتبة django_rest_multiple_models — مكتبة drf_multiple_model للغة APL للغة APL",
+  "description": "مكتبة drf_multiple_model للغة APL. كلمات عربية للغة APL تلف حزمة drf_multiple_model.",
+  "entry": "django_rest_multiple_models_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "django-rest-multiple-models"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "django_rest_multiple_models"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-django_rest_multiple_models"
+}
